@@ -539,6 +539,25 @@ document.addEventListener('click', e => {
   b.setAttribute('aria-expanded', String(open)); const t = b.querySelector('span'); if (t) t.textContent = open ? 'Show less' : 'Show more';
 });
 
+/* Variant spec groups (Specification / Safety / Interior ...) as an accordion: one open at a time, first open by default */
+(() => { let n = 0;
+  document.querySelectorAll('.xv__specs').forEach(specs => {
+    const groups = specs.querySelectorAll('.xv__g'); if (!groups.length) return;
+    groups.forEach((g, i) => {
+      const h = g.querySelector('h5'); if (!h) return;
+      const id = 'xvg-' + (++n), label = h.textContent.trim(), body = document.createElement('div'), inner = document.createElement('div'), btn = document.createElement('button');
+      while (h.nextSibling) inner.appendChild(h.nextSibling);
+      body.className = 'xv__body'; body.id = id; body.setAttribute('role', 'region'); body.setAttribute('aria-label', label); inner.className = 'xv__inner'; body.appendChild(inner);
+      btn.type = 'button'; btn.className = 'xv__tab'; btn.setAttribute('aria-controls', id); btn.textContent = label; h.textContent = ''; h.appendChild(btn); g.appendChild(body);
+      g.classList.add('is-acc'); const open = i === 0; g.classList.toggle('is-on', open); btn.setAttribute('aria-expanded', String(open));
+      btn.addEventListener('click', () => {
+        const willOpen = !g.classList.contains('is-on');
+        groups.forEach(o => { const on = o === g && willOpen; o.classList.toggle('is-on', on); const b = o.querySelector('.xv__tab'); if (b) b.setAttribute('aria-expanded', String(on)); });
+      });
+    });
+  });
+})();
+
 /* next vehicle strip: the car starts after the label, drives to the start of the name with headlights on, then stops with brake lights on */
 (() => { const n = document.querySelector(".nextm"); if (!n) return; const wrap = n.querySelector(".nextm__car"); if (!wrap) return;
   const lab = n.querySelector(":scope > span"), still = matchMedia("(prefers-reduced-motion: reduce)").matches;

@@ -53,7 +53,7 @@ const terms = {
     { h: '2. Your use of the website', p: [
       'You may use this website for your own personal, lawful purposes, to learn about Mitsubishi vehicles, genuine parts and services, and to contact us. You agree not to misuse the website, interfere with its operation, attempt unauthorized access, or submit false or misleading information.'] },
     { h: '3. Vehicle information, prices and availability', p: [
-      'We take care to keep the information on this website accurate, but specifications, equipment, colours, availability and prices can change without notice and may vary by market. Where a figure is not shown, it is being confirmed or is available on request.',
+      'We take care to keep the information on this website accurate, but specifications, equipment, colours, availability and prices can change without notice and may vary by market.',
       'Photographs and illustrations are for guidance only and may show equipment or finishes that are not part of every vehicle. Please confirm details with our team or an authorized Mitsubishi dealer before you decide to buy.'] },
     { h: '4. Enquiries and information you send us', p: [
       'When you send an enquiry, request a brochure or contact us through the website, please give accurate details so that we can reply. How we handle your information is described in our Privacy Policy.',
@@ -102,7 +102,7 @@ const disclaimer = {
     { h: 'General information only', p: [
       'The content of this website is provided for general information about Mitsubishi vehicles, genuine parts and services in Libya. It is not an offer to sell, a quotation, or a contract.'] },
     { h: 'Specifications, equipment and prices', p: [
-      'Vehicle specifications, equipment, colours, availability and prices may change at any time and can differ by model, variant and market. Prices are available on enquiry. Where a figure is shown as "On request", it is being confirmed.',
+      'Vehicle specifications, equipment, colours, availability and prices may change at any time and can differ by model, variant and market. Prices are available on enquiry.',
       'Please confirm the details of any vehicle with our team or an authorized Mitsubishi dealer before you decide to buy.'] },
     { h: 'Images and illustrations', p: [
       'Photographs, renderings and illustrations are for guidance. Vehicles shown may include optional or regional equipment, special finishes or driving conditions that are not part of the vehicle you buy. Images are not a guarantee of how a vehicle looks or performs.'] },

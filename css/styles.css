@@ -1185,7 +1185,14 @@ html.snap .media__preview { flex: none; height: clamp(380px, 54svh, 580px); max-
   .header__inner { gap: 20px; }
   .header__call span { display: none; }
   .header__right { gap: 16px; }
+  .nav a { letter-spacing: .08em; }
+  .nav ul { gap: 18px; }
 }
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .nav a { letter-spacing: .1em; }
+  .nav ul { gap: 22px; }
+}
+.nav a { white-space: nowrap; }
 
 /* MOBILE: spec tabs use sharp corners (match the banners) */
 @media (max-width: 700px) {

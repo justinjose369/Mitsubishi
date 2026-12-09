@@ -93,7 +93,7 @@ const carFx = (src, alt, w, h, withLamps) => {
 const clip = (src, alt, w, h, cls = '', extra = '') => `<figure class="clip ${cls}" data-clip${extra ? ' ' + extra : ''}>${img(src, alt, w, h)}</figure>`;
 
 /* ---------- shared header / footer ---------- */
-const NAV = [['Home', 'index.html', 'home'], ['About Us', 'about.html', 'about'], ['Cars', 'vehicles.html', 'cars'], ['Parts', 'parts.html', 'parts'], ['Fleet', 'fleet.html', 'fleet'], ['Media', 'media.html', 'media'], ['Contact Us', 'contact.html', 'contact']];
+const NAV = [['Home', 'index.html', 'home'], ['About Us', 'about.html', 'about'], ['Cars', 'vehicles.html', 'cars'], ['Parts', 'parts.html', 'parts'], ['Fleet', 'fleet.html', 'fleet'], ['Compare', 'compare.html', 'compare'], ['Media', 'media.html', 'media'], ['Contact Us', 'contact.html', 'contact']];
 const header = active => `
   <header class="header" id="header">
     <div class="header__inner">
@@ -377,7 +377,7 @@ ${m.views ? `<section class="xg" id="gallery" aria-labelledby="xg-t">
   </div>
 </section>
 
-<section class="xl" aria-label="Legal"><div class="wrap"><p class="note note--dark">Note: Equipment may vary by market. Please consult Mitsubishi Motors Libya for details. Items marked &ldquo;${TBC}&rdquo; are being confirmed.</p></div></section>
+<section class="xl" aria-label="Legal"><div class="wrap"><p class="note note--dark">Note: Equipment may vary by market. Please consult Mitsubishi Motors Libya for details.</p></div></section>
 
 <section class="xka" id="brochure" aria-labelledby="xka-t">
   <div class="wrap"><h2 class="xh2 xh2--dk" id="xka-t" data-a>Take the next step</h2>
@@ -398,7 +398,7 @@ ${m.views ? `<section class="xg" id="gallery" aria-labelledby="xg-t">
 /* ======================================================================== COMPARE ===== */
 const compareData = MODELS.map(m => ({ slug: m.slug, name: m.name, variants: m.variants.filter(v => !v.photo).map(v => ({ id: v.id, trim: v.trim, img: v.img.replace(/^(assets\/cars\/.*)\.webp$/, '$1.png'), photo: !!v.photo, engine: v.engine, trans: v.trans, cyl: v.cyl, drive: v.drive, fuel: v.fuel, body: v.body, power: v.power || TBC, torque: v.torque || TBC })) }));
 page('compare.html', {
-  title: 'Compare Variants', desc: 'Compare Mitsubishi variants in Libya side by side: engine, transmission, drivetrain and body.', active: 'cars', hdr: 'solid',
+  title: 'Compare Variants', desc: 'Compare Mitsubishi variants in Libya side by side: engine, transmission, drivetrain and body.', active: 'compare', hdr: 'solid',
   body: `
 <section class="ph ph--forge" id="cmpHero">
   <div class="fg__trail" id="fgTrail" aria-hidden="true">${["story-l200.webp","story-outlander.webp","story-xpander.webp","story-destinator.webp","l200-ext.webp","l200-hill.webp","drive.webp","web/Destinator.jpg","web/Sportero.jpg"].map(f => `<div class="fg__item">${img('assets/img/' + f, '', 216, 270, 'loading="eager" draggable="false"')}</div>`).join('')}</div>
@@ -414,7 +414,6 @@ page('compare.html', {
       <label class="tog"><input type="checkbox" id="cmpDiffOnly"><span>Display the differences only</span></label></div>
     <div class="cmp__wrap"><div class="cmp__grid" id="cmpTable"></div></div>
     <p class="cmp__none" id="cmpNone" hidden>No confirmed differences between the selected vehicles.</p>
-    <p class="note" data-a>Only confirmed specifications are compared. &ldquo;${TBC}&rdquo; means the figure is being confirmed.</p>
   </div>
 </section>
 ${ctaBand({ title: 'Found your variant?', text: 'Tell us which one you prefer and we will take it from there.', imgSrc: 'assets/img/drive.webp' })}`,
@@ -601,7 +600,7 @@ page('media.html', {
 <section class="ph ph--editorial"><div class="wrap ph__in">${eyebrow('Media')}${split('h1', 'big ph__title', 'News &amp; <span class="accent">Events</span>')}<p class="lede" data-a>What&rsquo;s new at Mitsubishi.</p></div></section>
 <section class="news sec sec--paper"><div class="wrap">
   ${feat(NEWS[0], 'news')}
-  <div class="sec-head sec-head--sp"><h2 class="h2" data-a>Latest news</h2><div data-a>${btn('blog.html', 'Read the blog', 'btn--ghost')}</div></div>
+  <div class="sec-head sec-head--sp"><h2 class="h2" data-a>Recent highlights</h2></div>
   <ul class="ngrid">${NEWS.slice(1).map(a => card(a, 'news')).join('')}</ul>
   <div class="sec-head sec-head--sp"><h2 class="h2" data-a>From the blog</h2><div data-a>${btn('blog.html', 'All articles', 'btn--ghost')}</div></div>
   <ul class="ngrid">${BLOG.slice(-3).map(a => card(a, 'blog')).join('')}</ul>
