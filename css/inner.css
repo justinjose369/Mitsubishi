@@ -1305,3 +1305,7 @@ html { scroll-padding-top: 56px; }
 .xv__g--l li { padding: 14px 0; font-size: 15px; line-height: 1.6; break-inside: avoid; }
 @media (min-width: 900px) { .xv__g.is-on ul, .xv__g.is-on dl { column-gap: 64px; } }
 @media (max-width: 599px) { .xv__tab { min-height: 64px; padding-block: 18px; } .xv__g.is-on .xv__inner { padding-bottom: 28px; } }
+
+
+/* Compare banner: tagline left-aligned on the same edge as the title */
+#cmpHero .fg__mid { place-items: center start; text-align: left; padding-inline: max(var(--pad), calc((100% - var(--max)) / 2 + var(--pad))); }
