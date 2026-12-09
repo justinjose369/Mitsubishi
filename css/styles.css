@@ -1237,3 +1237,7 @@ html.snap .media__preview { flex: none; height: clamp(380px, 54svh, 580px); max-
 @media (min-width: 1024px) {
   .scrollcue { display: block; left: auto; right: var(--pad); bottom: clamp(18px, 3vh, 32px); transform: none; }
 }
+
+/* Home fleet intro: forced line break after "our dedicated" only where the line is wide enough */
+.br-lg { display: none; }
+@media (min-width: 992px) { .br-lg { display: inline; } .fleet__introrow .lede { flex: 1 1 auto; max-width: 840px; } }

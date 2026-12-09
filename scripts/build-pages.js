@@ -477,7 +477,7 @@ page('fleet.html', {
 <section class="ph ph--fleet">
   <div class="ph__bg" data-parallax>${img('assets/img/dev-dunes-single-cab.webp', 'Black Mitsubishi L200 single cab kicking up dust in the mountains', 1942, 809).replace('loading="lazy"', 'loading="eager"')}</div><div class="ph__shade"></div>
   <div class="wrap ph__in ph__in--end">${eyebrow('Fleet solutions')}${split('h1', 'big ph__title', 'Driving your business <span class="accent">further</span>')}
-    <div class="ph__row"><p class="lede" data-a>Whether there&rsquo;s just one employee in your company or 500, there is something in the range to suit.</p><div data-a>${btn('#fleet-form', 'Start your enquiry')}</div></div></div>
+    <div class="ph__row"><p class="lede" data-a>From a single vehicle to an entire fleet, we have the perfect solution for your business.</p><div data-a>${btn('#fleet-form', 'Start your enquiry')}</div></div></div>
 </section>
 
 <section class="fsv fsv--stack sec sec--paper" aria-labelledby="fs-t">
