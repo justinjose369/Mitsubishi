@@ -624,7 +624,7 @@ page('article.html', {
   <div class="art__figure wrap"><figure class="clip" data-clip id="artFig"></figure></div>
   <div class="art__body wrap"><div class="prose" id="artBody"></div></div>
 </article>
-<section class="strip strip--light"><div class="wrap strip__in"><div>${eyebrow('Keep reading')}<h2 class="h2">More from Mitsubishi</h2></div><div>${btn('media.html', 'News &amp; events')} ${btn('blog.html', 'Blog', 'btn--ghost')}</div></div></section>`,
+<section class="strip strip--light"><div class="wrap strip__in"><div>${eyebrow('Keep reading')}<h2 class="h2">More from Mitsubishi</h2></div><div>${btn('media.html', 'News &amp; events')} ${btn('blog.html', 'Blog', 'btn--ghost', 'id="artBlogBtn"')}</div></div></section>`,
   after: `<script>window.MMK_ARTICLES=${JSON.stringify({ news: NEWS, blog: BLOG })};</script>`
 });
 
