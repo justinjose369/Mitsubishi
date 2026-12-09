@@ -595,15 +595,13 @@ ${ctaBand({ title: 'Let’s talk cars', text: 'Visit our team in Tripoli or get 
 const card = (a, kind) => `<li class="ncard" data-a><a href="article.html?id=${a.id}&amp;k=${kind}"><figure>${img(a.img, a.title, 600, 400, a.pos ? `style="object-position:${a.pos}"` : '')}</figure><p class="ncard__m"><span>${a.cat}</span>${a.date ? `<time>${a.date}</time>` : ''}</p><h3>${a.title}</h3><em>Read more ${ic('arrow-right')}</em></a></li>`;
 const feat = (a, kind) => `<article class="featn"><a href="article.html?id=${a.id}&amp;k=${kind}">${clip(a.img, a.title, 1200, 800, 'featn__img')}<div><p class="ncard__m" data-a><span>Featured</span>${a.date ? `<time>${a.date}</time>` : ''}</p>${split('h2', 'h2', a.title)}<p class="lede" data-a>${a.ex}</p><em class="btn btn--solid" data-a>Read more ${ic('arrow-right')}</em></div></a></article>`;
 page('media.html', {
-  title: 'News & Events', desc: 'News and events from Mitsubishi Motors Libya.', active: 'media', hdr: 'solid',
+  title: 'In the spotlight', desc: 'News and events from Mitsubishi Motors Libya.', active: 'media', hdr: 'solid',
   body: `
-<section class="ph ph--editorial"><div class="wrap ph__in">${eyebrow('Media')}${split('h1', 'big ph__title', 'News &amp; <span class="accent">Events</span>')}<p class="lede" data-a>What&rsquo;s new at Mitsubishi.</p></div></section>
+<section class="ph ph--editorial"><div class="wrap ph__in">${eyebrow('Media')}${split('h1', 'big ph__title', 'In the <span class="accent">spotlight</span>')}<p class="lede" data-a>What&rsquo;s new at Mitsubishi.</p></div></section>
 <section class="news sec sec--paper"><div class="wrap">
   ${feat(NEWS[0], 'news')}
   <div class="sec-head sec-head--sp"><h2 class="h2" data-a>Recent highlights</h2></div>
-  <ul class="ngrid">${NEWS.slice(1).map(a => card(a, 'news')).join('')}</ul>
-  <div class="sec-head sec-head--sp"><h2 class="h2" data-a>From the blog</h2><div data-a>${btn('blog.html', 'All articles', 'btn--ghost')}</div></div>
-  <ul class="ngrid">${BLOG.slice(-3).map(a => card(a, 'blog')).join('')}</ul>
+  <ul class="ngrid">${NEWS.slice(1, 3).map(a => card(a, 'news')).join('')}</ul>
 </div></section>
 ${ctaBand({ title: 'Stay in the loop', text: 'Ask our team about the latest offers and vehicles.', imgSrc: 'assets/img/dev-forest.webp' })}`
 });

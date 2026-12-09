@@ -18,6 +18,6 @@ http.createServer((req, res) => {
       if (!(start >= 0) || !(end >= start) || start >= st.size) { res.writeHead(416, { 'Content-Range': 'bytes */' + st.size }); return res.end(); }
       res.writeHead(206, { 'Content-Type': type, 'Content-Range': `bytes ${start}-${end}/${st.size}`, 'Accept-Ranges': 'bytes', 'Content-Length': end - start + 1 });
       fs.createReadStream(file, { start, end }).pipe(res);
-    } else { res.writeHead(200, { 'Content-Type': type, 'Content-Length': st.size, 'Cache-Control': 'public, max-age=3600' }); fs.createReadStream(file).pipe(res); }
+    } else { res.writeHead(200, { 'Content-Type': type, 'Content-Length': st.size, 'Cache-Control': 'no-cache' }); fs.createReadStream(file).pipe(res); }
   });
 }).listen(port, () => console.log('Mitsubishi Motors Libya site: http://localhost:' + port));
