@@ -24,9 +24,9 @@ const MMK_EXTRA = {
     story: { name: 'Pajero Sport', kind: 'SUV', photo: { src: 'assets/img/story-pajero-sport', big: 2000, ar: 1.4065, fx: .665, fy: .56, cw: .49 }, spec: { value: 2019, unit: 'Debut', label: 'Global debut of the new Pajero Sport' } },
     details: {
       design: { lead: 'A refined, powerful appearance with a sculpted body and alloy wheels.', rows: [['Model', 'Pajero Sport'], ['Body', 'Mid-size SUV'], ['Wheels', 'Alloy']] },
-      performance: { lead: 'Full specification is confirmed by trim. Ask our showroom team for the details.', rows: [['Engine', REQ], ['Power', REQ], ['Torque', REQ], ['Transmission', REQ], ['Drive', REQ], ['Fuel', REQ]] },
-      safety: { lead: NOTE, rows: [['Braking', REQ], ['Stability', REQ], ['Airbags', REQ], ['Driver assist', REQ]] },
-      comfort: { lead: NOTE, rows: [['Climate', REQ], ['Infotainment', REQ], ['Seating', REQ], ['Access', REQ]] }
+      performance: { lead: 'A 2.4 L MIVEC turbo diesel with an 8-speed automatic and Super-Select 4WD-II.', rows: [['Engine', '2.4 L Turbo Diesel'], ['Power', '133 kW @ 3,500 rpm'], ['Torque', '430 Nm @ 2,500 rpm'], ['Transmission', '8-speed automatic'], ['Drive', 'Super-Select 4WD-II'], ['Fuel', 'Diesel']] },
+      safety: { lead: 'Driver assistance that watches the lanes and the space behind you.', rows: [['Lane Change Assist', 'Yes'], ['Rear Cross Traffic Alert', 'Yes']] },
+      comfort: { lead: 'A connected cabin with a digital meter and a hands-free tailgate.', rows: [['Display audio', '8-inch Smartphone-Link'], ['Meter', '8-inch colour LCD'], ['Tailgate', 'Power, hands-free']] }
     }
   },
   'destinator-m-line': {
@@ -34,9 +34,9 @@ const MMK_EXTRA = {
     story: { name: 'Destinator', kind: 'SUV', photo: { src: 'assets/img/story-destinator', ar: 1.814, fx: .55, fy: .58, cw: .33 }, spec: { value: 161, unit: 'hp', label: 'Turbocharged engine power' } },
     details: {
       design: { lead: 'A confident SUV stance with a two-tone roof and sculpted body lines.', rows: [['Model', 'Destinator'], ['Trim', 'M Line'], ['Roof', 'Two-tone'], ['Wheels', 'Alloy']] },
-      performance: { lead: 'A 1.5 L turbocharged petrol engine. Figures are market-dependent; the showroom confirms the exact specification.', rows: [['Engine', '1.5 L Turbo'], ['Power', '161 hp'], ['Torque', '250 Nm'], ['Transmission', 'CVT'], ['Drive', REQ], ['Fuel', 'Petrol']] },
-      safety: { lead: NOTE, rows: [['Braking', REQ], ['Stability', REQ], ['Airbags', REQ], ['Driver assist', REQ]] },
-      comfort: { lead: NOTE, rows: [['Climate', REQ], ['Infotainment', REQ], ['Seating', REQ], ['Access', REQ]] }
+      performance: { lead: 'A 1.5 L turbocharged petrol engine. Figures are market-dependent; the showroom confirms the exact specification.', rows: [['Engine', '1.5 L Turbo'], ['Power', '161 hp'], ['Torque', '250 Nm'], ['Transmission', 'CVT'], ['Drive', '2WD'], ['Fuel', 'Petrol']] },
+      safety: { lead: 'Six airbags, stability control and a rearview camera come with the M Line.', rows: [['Braking', 'ABS + EBD + BA'], ['Stability', 'ASC + TCL'], ['Airbags', 'Front, side & curtain'], ['Driver assist', 'Hill Start Assist, rear camera']] },
+      comfort: { lead: 'Seven seats, a smartphone-link display and keyless push-button start.', rows: [['Climate', 'Manual A/C + rear cooler'], ['Infotainment', '8" Smartphone-link Display Audio'], ['Seating', '7 seats'], ['Access', 'Keyless, push-button start']] }
     }
   },
   'l200-glx-diesel': {
@@ -44,9 +44,9 @@ const MMK_EXTRA = {
     story: { name: 'L200', kind: 'Pickup', photo: { src: 'assets/img/story-l200', ar: 2.009, fx: .46, fy: .66, cw: .35, dy: .2 }, spec: { value: 330, unit: 'Nm', label: 'Diesel torque for heavy loads' } },
     details: {
       design: { lead: 'A strong double-cab pickup stance, with alloy wheels and LED tail lamps.', rows: [['Body', 'Double Cab'], ['Trim', 'GLX'], ['Wheels', 'Alloy'], ['Tail lamps', 'LED']] },
-      performance: { lead: 'A 2442 cc diesel engine tuned for load-carrying and everyday strength.', rows: [['Engine', '2442 cc'], ['Power', '147 hp'], ['Torque', '330 Nm'], ['Transmission', REQ], ['Drive', '4WD'], ['Fuel', 'Diesel']] },
-      safety: { lead: 'Active braking and stability systems come standard with the GLX.', rows: [['Braking', 'ABS + BA'], ['Stability', 'ESP + TCS'], ['Assist', 'Hill start'], ['Airbags', REQ]] },
-      comfort: { lead: 'A comfortable cabin with the everyday conveniences you expect.', rows: [['Climate', 'Auto A/C'], ['Infotainment', 'Touchscreen'], ['Access', 'Keyless'], ['Seating', REQ]] }
+      performance: { lead: 'A 2442 cc diesel engine tuned for load-carrying and everyday strength.', rows: [['Engine', '2442 cc'], ['Power', '147 hp'], ['Torque', '330 Nm'], ['Transmission', 'Manual'], ['Drive', '4WD'], ['Fuel', 'Diesel']] },
+      safety: { lead: 'Active braking and stability systems come standard with the GLX.', rows: [['Braking', 'ABS + BA'], ['Stability', 'ESP + TCS'], ['Assist', 'Hill start'], ['Airbags', 'Driver SRS']] },
+      comfort: { lead: 'A comfortable cabin with the everyday conveniences you expect.', rows: [['Climate', 'Auto A/C'], ['Infotainment', 'Touchscreen'], ['Access', 'Keyless'], ['Seating', '5 seats']] }
     }
   },
   'outlander-sport-h-line': {
@@ -54,9 +54,9 @@ const MMK_EXTRA = {
     story: { name: 'Outlander', kind: 'SUV', photo: { src: 'assets/img/story-outlander', big: 2560, ar: 1.794, fx: .5, fy: .63, cw: .36 }, spec: { value: 181, unit: 'hp', label: '2.5 L engine power' } },
     details: {
       design: { lead: 'A sleek compact SUV profile with a sporty stance.', rows: [['Model', 'Outlander Sport'], ['Trim', 'H Line'], ['Body', 'Compact SUV'], ['Wheels', 'Alloy']] },
-      performance: { lead: 'A 2.0 L petrol engine. Figures are market-dependent; the showroom confirms the exact specification.', rows: [['Engine', '2.0 L'], ['Power', '148 hp'], ['Torque', REQ], ['Transmission', REQ], ['Drive', REQ], ['Fuel', 'Petrol']] },
-      safety: { lead: NOTE, rows: [['Braking', REQ], ['Stability', REQ], ['Airbags', REQ], ['Driver assist', REQ]] },
-      comfort: { lead: NOTE, rows: [['Climate', REQ], ['Infotainment', REQ], ['Seating', REQ], ['Access', REQ]] }
+      performance: { lead: 'A 1.5 L petrol engine with an automatic transmission, tuned for the city and the open road.', rows: [['Engine', '1.5 L'], ['Power', '174 hp'], ['Torque', '279 Nm'], ['Transmission', 'Automatic'], ['Drive', '2WD'], ['Fuel', 'Petrol']] },
+      safety: { lead: 'Six airbags, stability control and blind spot warning come with the H Line.', rows: [['Braking', 'ABS + EBD + BA'], ['Stability', 'ASC + TCL'], ['Airbags', 'Front, side & curtain'], ['Driver assist', 'BSW, LCA, RCTA']] },
+      comfort: { lead: 'Dual-zone climate, a smartphone-link display and keyless entry.', rows: [['Climate', 'Dual-zone auto A/C'], ['Infotainment', '8" Smartphone-link Display Audio'], ['Seating', '5 seats'], ['Access', 'Keyless, push-button start']] }
     }
   },
   'xpander': {
@@ -64,9 +64,9 @@ const MMK_EXTRA = {
     story: { name: 'Xpander', kind: 'Family MPV', photo: { src: 'assets/img/story-xpander', ar: 2.127, fx: .64, fy: .59, cw: .42 }, spec: { value: 7, unit: 'Seats', label: 'Room for the whole family' } },
     details: {
       design: { lead: 'A practical, space-focused body with a tall roofline and wide cabin.', rows: [['Model', 'Xpander'], ['Body', 'MPV'], ['Seating', '7 seats'], ['Wheels', 'Alloy']] },
-      performance: { lead: 'A 1.5 L petrol engine tuned for efficient everyday family driving.', rows: [['Engine', '1.5 L'], ['Power', '103 hp'], ['Torque', '141 Nm'], ['Transmission', REQ], ['Drive', 'FWD'], ['Fuel', 'Petrol']] },
-      safety: { lead: NOTE, rows: [['Braking', REQ], ['Stability', REQ], ['Airbags', REQ], ['Driver assist', REQ]] },
-      comfort: { lead: NOTE, rows: [['Climate', REQ], ['Infotainment', REQ], ['Seating', REQ], ['Access', REQ]] }
+      performance: { lead: 'A 1.5 L petrol engine tuned for efficient everyday family driving.', rows: [['Engine', '1.5 L'], ['Power', '103 hp'], ['Torque', '141 Nm'], ['Transmission', 'Automatic'], ['Drive', 'FWD'], ['Fuel', 'Petrol']] },
+      safety: { lead: 'Stability control, Hill Start Assist and dual front airbags come as standard.', rows: [['Braking', 'ABS + EBD + BA'], ['Stability', 'ASC + TCL'], ['Airbags', 'Driver & passenger SRS'], ['Driver assist', 'Hill Start Assist']] },
+      comfort: { lead: 'Seven seats, rear air vents and a smartphone-link display for the whole family.', rows: [['Climate', 'A/C + rear air circulator'], ['Infotainment', 'Smartphone-link Display Audio'], ['Seating', '7 seats'], ['Access', 'Keyless, push-button start']] }
     }
   }
 };
